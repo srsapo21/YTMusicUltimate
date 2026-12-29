@@ -55,7 +55,7 @@ concurrency:
 jobs:
   build:
     name: Build YTMusicUltimate
-    runs-on: xcode-27
+    runs-on: macos-latest
     timeout-minutes: 60
     permissions:
       contents: write
